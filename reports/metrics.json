@@ -1,0 +1,187 @@
+{
+  "dataset": {
+    "adults": 19750,
+    "adults_represented_millions": 28.14,
+    "products": 13,
+    "adoption": {
+      "Mobile money": 0.8924,
+      "Bank account": 0.2828,
+      "Mobile bank (M-Shwari, KCB M-Pesa)": 0.3259,
+      "SACCO": 0.1168,
+      "Chama": 0.2829,
+      "Fuliza": 0.1839,
+      "Hustler Fund": 0.2885,
+      "Digital app loan": 0.0238,
+      "Private insurance": 0.063,
+      "NHIF / SHA": 0.1944,
+      "NSSF": 0.1139,
+      "Private pension": 0.017,
+      "Investments": 0.0268
+    },
+    "share_with_no_recommendable_product": 0.2896,
+    "mean_products_held": 2.81
+  },
+  "top_lift_pairs": {
+    "Private insurance -> Private pension": 9.94,
+    "Private pension -> Private insurance": 9.94,
+    "Private pension -> Investments": 7.23,
+    "Investments -> Private pension": 7.23,
+    "Investments -> Private insurance": 6.97,
+    "Private insurance -> Investments": 6.97,
+    "Private pension -> NSSF": 6.7,
+    "NSSF -> Private pension": 6.7
+  },
+  "svd_components": 2,
+  "ranker_trees": 282,
+  "test": {
+    "Popularity": {
+      "hit_rate@1": 0.2386,
+      "hit_rate@3": 0.6988,
+      "ndcg@3": 0.4952,
+      "mrr": 0.4892,
+      "n": 1982.0,
+      "weighted_hit_rate@3": 0.6925
+    },
+    "Segment popularity": {
+      "hit_rate@1": 0.3613,
+      "hit_rate@3": 0.7291,
+      "ndcg@3": 0.5738,
+      "mrr": 0.5767,
+      "n": 1982.0,
+      "weighted_hit_rate@3": 0.7388
+    },
+    "Item-item CF": {
+      "hit_rate@1": 0.2891,
+      "hit_rate@3": 0.72,
+      "ndcg@3": 0.5296,
+      "mrr": 0.5233,
+      "n": 1982.0,
+      "weighted_hit_rate@3": 0.7352
+    },
+    "Matrix factorisation (SVD)": {
+      "hit_rate@1": 0.2921,
+      "hit_rate@3": 0.7336,
+      "ndcg@3": 0.5466,
+      "mrr": 0.5339,
+      "n": 1982.0,
+      "weighted_hit_rate@3": 0.7434
+    },
+    "Hybrid ranker (LightGBM)": {
+      "hit_rate@1": 0.4768,
+      "hit_rate@3": 0.8138,
+      "ndcg@3": 0.6725,
+      "mrr": 0.6627,
+      "n": 1982.0,
+      "weighted_hit_rate@3": 0.8026
+    }
+  },
+  "best_baseline": "Matrix factorisation (SVD)",
+  "hit_rate_by_basket_size": {
+    "Hybrid ranker (LightGBM)": {
+      "0": 0.8082,
+      "1": 0.7907,
+      "2": 0.7935,
+      "3+": 0.8589
+    },
+    "Matrix factorisation (SVD)": {
+      "0": 0.6918,
+      "1": 0.7236,
+      "2": 0.7198,
+      "3+": 0.8098
+    },
+    "Popularity": {
+      "0": 0.6918,
+      "1": 0.7215,
+      "2": 0.6608,
+      "3+": 0.7117
+    }
+  },
+  "test_by_basket_size_n": {
+    "0": 662,
+    "1": 492,
+    "2": 339,
+    "3": 489
+  },
+  "hit_rate_by_group": {
+    "Sex: Male": {
+      "hit": 0.78,
+      "lo": 0.751,
+      "hi": 0.805,
+      "n": 840.0
+    },
+    "Sex: Female": {
+      "hit": 0.839,
+      "lo": 0.813,
+      "hi": 0.862,
+      "n": 1142.0
+    },
+    "Area: Urban": {
+      "hit": 0.813,
+      "lo": 0.792,
+      "hi": 0.837,
+      "n": 670.0
+    },
+    "Area: Rural": {
+      "hit": 0.814,
+      "lo": 0.794,
+      "hi": 0.836,
+      "n": 1312.0
+    },
+    "Wealth: Lowest": {
+      "hit": 0.83,
+      "lo": 0.781,
+      "hi": 0.876,
+      "n": 330.0
+    },
+    "Wealth: Middle": {
+      "hit": 0.79,
+      "lo": 0.751,
+      "hi": 0.825,
+      "n": 415.0
+    },
+    "Wealth: Highest": {
+      "hit": 0.802,
+      "lo": 0.758,
+      "hi": 0.846,
+      "n": 339.0
+    }
+  },
+  "next_best_product_millions": {
+    "Chama": 8.86,
+    "Mobile bank (M-Shwari, KCB M-Pesa)": 5.93,
+    "Hustler Fund": 4.96,
+    "Bank account": 3.46,
+    "Fuliza": 1.72,
+    "NHIF / SHA": 1.5,
+    "SACCO": 1.09,
+    "NSSF": 0.51,
+    "Private insurance": 0.1,
+    "Investments": 0.02
+  },
+  "in_top3_millions": {
+    "Chama": 17.94,
+    "Hustler Fund": 15.31,
+    "Mobile bank (M-Shwari, KCB M-Pesa)": 14.22,
+    "Bank account": 12.46,
+    "Fuliza": 10.02,
+    "NHIF / SHA": 6.19,
+    "SACCO": 4.64,
+    "NSSF": 1.52,
+    "Private insurance": 1.42,
+    "Investments": 0.33,
+    "Private pension": 0.2,
+    "Digital app loan": 0.13
+  },
+  "ranker_importance_share": {
+    "Item-item CF score": 0.344,
+    "County": 0.146,
+    "Segment popularity score": 0.116,
+    "Which product": 0.099,
+    "SVD score": 0.084,
+    "Age": 0.062,
+    "Popularity score": 0.046,
+    "Livelihood": 0.025,
+    "Internet frequency": 0.021,
+    "Education": 0.011
+  }
+}
